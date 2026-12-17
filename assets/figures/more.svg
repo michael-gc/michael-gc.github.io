@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580">
+  <title>Mixture of Routers and Experts for continual reinforcement learning</title>
+  <desc>The task sets masks for three example experts. The select router uses the current state to choose two experts for this action.</desc>
+  <rect width="960" height="580" fill="white"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" fill="#1e3b4d" font-weight="600" stroke-linejoin="round" stroke-linecap="round">
+    <g fill="none" stroke="#425e72" stroke-width="4">
+      <path d="M152 127v41m-10-10 10 10 10-10M299 232h34V98h41m-11-9 11 9-11 9m-30 125h41m-11-9 11 9-11 9m-30-9v134h41m-11-9 11 9-11 9"/>
+      <path d="M156 506h45m-11-10 11 10-11 10m252 0H804V296m-10 12 10-12 10 12" stroke="#6e649d" stroke-dasharray="10 8"/>
+      <path d="M710 98H804V173m-10-11 10 11 10-11" stroke="#277c87" stroke-width="6"/>
+      <path d="M710 366H773V283m-10 11 10-11 10 11" stroke="#bb692c" stroke-width="6"/>
+      <path d="M710 232h34" stroke="#a0acb7" stroke-dasharray="6 8"/>
+      <path d="M849 232h79m-13-12 13 12-13 12" stroke-width="5"/>
+    </g>
+    <rect x="83" y="58" width="138" height="68" rx="34" fill="#e9eff6"/>
+    <text x="152" y="102">Task</text>
+    <rect x="20" y="181" width="278" height="102" rx="14" fill="#dce8f7" stroke="#587ea4" stroke-width="3"/>
+    <text x="159" y="242" font-size="34">Mask Router</text>
+    <g transform="translate(386 44)">
+    <rect width="324" height="108" rx="15" fill="#def2f3" stroke="#277c87" stroke-width="2.5"/>
+    <rect x="18" y="37" width="16" height="34" rx="3" fill="#277c87"/><rect x="39" y="37" width="16" height="34" rx="3" fill="white"/><rect x="60" y="37" width="16" height="34" rx="3" fill="#277c87"/><rect x="81" y="37" width="16" height="34" rx="3" fill="#277c87"/><rect x="102" y="37" width="16" height="34" rx="3" fill="white"/>
+    <path d="M133 54h35m-11-9 11 9-11 9" stroke="#277c87" stroke-width="4" fill="none"/>
+    <text x="245" y="63" fill="#1d3747">Expert 1</text>
+  </g>
+  <g transform="translate(386 178)">
+    <rect width="324" height="108" rx="15" fill="#edf2f6" stroke="#94a3ac" stroke-width="2.5"/>
+    <rect x="18" y="37" width="16" height="34" rx="3" fill="#94a3ac"/><rect x="39" y="37" width="16" height="34" rx="3" fill="#94a3ac"/><rect x="60" y="37" width="16" height="34" rx="3" fill="white"/><rect x="81" y="37" width="16" height="34" rx="3" fill="white"/><rect x="102" y="37" width="16" height="34" rx="3" fill="#94a3ac"/>
+    <path d="M133 54h35m-11-9 11 9-11 9" stroke="#94a3ac" stroke-width="4" fill="none"/>
+    <text x="245" y="63" fill="#70818e">Expert 2</text>
+  </g>
+  <g transform="translate(386 312)">
+    <rect width="324" height="108" rx="15" fill="#ffeed7" stroke="#bb692c" stroke-width="2.5"/>
+    <rect x="18" y="37" width="16" height="34" rx="3" fill="white"/><rect x="39" y="37" width="16" height="34" rx="3" fill="#bb692c"/><rect x="60" y="37" width="16" height="34" rx="3" fill="#bb692c"/><rect x="81" y="37" width="16" height="34" rx="3" fill="white"/><rect x="102" y="37" width="16" height="34" rx="3" fill="#bb692c"/>
+    <path d="M133 54h35m-11-9 11 9-11 9" stroke="#bb692c" stroke-width="4" fill="none"/>
+    <text x="245" y="63" fill="#1d3747">Expert 3</text>
+  </g>
+    <circle cx="799" cy="232" r="46" fill="#f4f0fe" stroke="#756aa1" stroke-width="3"/>
+    <text x="799" y="247" font-size="48" fill="#685b93">Σ</text>
+    <text x="896" y="209" font-size="25">Action</text>
+    <rect x="20" y="473" width="134" height="66" rx="33" fill="#f0eff9"/>
+    <text x="87" y="516">State</text>
+    <rect x="212" y="461" width="240" height="90" rx="14" fill="#eee9fd" stroke="#756aa1" stroke-width="3"/>
+    <text x="332" y="516" font-size="31">Select Router</text>
+    <text x="615" y="486" font-size="27" fill="#685b93">Top-K selection</text>
+  </g>
+</svg>

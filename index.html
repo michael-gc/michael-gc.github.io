@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Chao Guo's academic homepage at the Institute of Automation, Chinese Academy of Sciences. Research, publications, news, and opportunities in robotics, narrative generation, and human–AI collaboration.">
+  <meta name="theme-color" content="#f7f5ef">
+  <title>Chao Guo | Academic Homepage</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="views.css">
+  <link rel="preload" href="./assets/painting.webp" as="image">
+</head>
+<body>
+  <a id="skip" class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="site-header-inner frame">
+      <a class="brand" href="#/" aria-label="Chao Guo, home">Chao Guo</a>
+      <nav id="nav" class="main-nav" aria-label="Main navigation"></nav>
+      <div class="languages" role="group" aria-label="Language">
+        <button lang="en" id="en" aria-pressed="true" aria-label="English">EN</button>
+        <span aria-hidden="true">/</span>
+        <button lang="zh-CN" id="zh" aria-pressed="false" aria-label="中文">中</button>
+      </div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero frame">
+      <div class="hero-copy">
+        <h1>Chao Guo</h1>
+        <p class="hero-summary"><span class="affiliation">Chao Guo is currently an Associate Professor at the <a href="https://ia.cas.cn/rcdw/fyjy/202604/t20260408_8182614.html">Institute of Automation, Chinese Academy of Sciences</a>.</span> His research interests include artificial intelligence, large foundation models, agentic reasoning for long-horizon tasks, intelligent decision-making, and the application of these methods to robotic painting and narrative generation.</p>
+        <div class="profile-links"><a href="mailto:chao.guo@ia.ac.cn">chao.guo@ia.ac.cn</a><a href="https://scholar.google.com/citations?user=96iUgVcAAAAJ">Google Scholar</a><a href="#openings">Openings</a></div>
+      </div>
+      <figure class="hero-figure"><a class="hero-image" href="#/research/robotic-painting"><img src="assets/painting.webp" alt="A blue robot arm painting an abstract canvas" width="1440" height="1080"></a>
+      </figure>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="frame site-footer-inner" id="footer"></div></footer>
+  <dialog id="citation" aria-labelledby="cite-heading"></dialog>
+  <dialog id="figure-view" aria-labelledby="figure-title"></dialog>
+  <script src="papers.js"></script>
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+  <script src="publications.js"></script>
+  <script src="research.js"></script>
+</body>
+</html>

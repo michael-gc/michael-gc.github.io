@@ -1,0 +1,140 @@
+/* Projects and contact */
+.project-grid,.project-top{display:grid;align-items:start;gap:clamp(36px,5vw,74px)}
+.project-grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:42px}
+.project-experience{margin-top:clamp(2rem,4vw,3.5rem);padding-top:clamp(1.6rem,3vw,2.6rem)}
+.project-experience p{margin-top:.85rem;color:var(--muted);font-size:1.06rem}
+.project{display:flex;flex-direction:column;height:100%;padding-top:24px;border-top:1px solid var(--line)}
+.project img{width:100%;margin:0 auto 20px;aspect-ratio:2.05;object-fit:cover}
+.illustration{height:auto;border-radius:.35rem;transition:transform .3s}
+.mini-projects img{aspect-ratio:1.7;object-fit:cover}
+.project a,.mini-projects a{text-decoration:none}
+.project-grid a:is([href="#research/gui"],[href="#research/games"]) h2,
+.featured-project-link[href="#research/gui"] h3{text-wrap:balance}
+.project-top img{aspect-ratio:1.45;object-fit:cover}
+.project a:hover img,.mini-projects a:hover img{transform:translateY(-4px)}
+.project p,.project-top p{color:var(--text);font-size:1.055rem;line-height:1.76}
+.project p{margin:10px 0 18px;flex-grow:1}
+.mini-projects{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;padding-top:10px}
+.mini-projects.others{grid-template-columns:repeat(3,1fr);margin-top:18px}
+.mini-projects a{text-align:center;font-size:1.07rem;font-weight:580}
+.mini-projects img{margin-bottom:18px}
+.project-top{grid-template-columns:1.15fr 1fr;align-items:center;margin:26px 0 55px}
+.back{margin-top:38px;gap:5px}
+.project-top p{margin:18px 0}
+.project-top .project-links{margin-top:25px;row-gap:16px}
+.lead,.project-top .lead{font-size:1.25rem;color:var(--ink);line-height:1.6;letter-spacing:-.015em}
+
+@media(max-width:1020px){
+  .site-header-inner{gap:1.1rem}
+  .languages{padding-left:.95rem}
+  .main-nav{gap:1.25rem}
+  .main-nav a{font-size:.95rem}
+  .hero{gap:2rem}
+  .grants li{column-gap:1rem;grid-template-columns:7rem minmax(0,1fr) 9.3rem}
+  .hero-summary{font-size:1.08rem;margin-top:1rem}
+  .annual{grid-template-columns:1fr;gap:22px}
+  .paper{grid-template-columns:185px 1fr;gap:23px}
+  .resources .keywords{flex-basis:100%;border:0;padding:0}
+}
+@media(max-width:850px){
+  :root{scroll-padding-top:120px}
+  .site-header-inner{padding-top:12px;gap:0;flex-wrap:wrap;justify-content:space-between}
+  .languages{border:0;padding:0}
+  .main-nav{margin:0 0 -1px;width:100%;min-height:45px;order:3;justify-content:space-between;gap:4px}
+  .main-nav a{font-size:.97rem}
+  .brand{margin:0}
+  .news li{grid-template-columns:100px 1fr;font-size:1.02rem}
+  .news li>div{padding-left:22px}
+  .filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 12px}
+  .search-wrap{grid-column:1/-1}
+  .year-picker button{padding:5px 13px}
+  .project-grid{gap:30px}
+  .project-links{gap:12px 17px}
+  .project p{font-size:1rem}
+  .project-top,.paper-overview{grid-template-columns:1fr;gap:26px}
+  .project-top img{max-width:520px;margin-inline:auto}
+  .project-top{margin:17px 0 26px}
+  .project-top img{grid-row:1}
+  .project-top .lead,.lead{font-size:1.12rem}
+  .mini-projects{gap:20px}
+  .paper{grid-template-columns:165px 1fr;gap:20px}
+  .grants li{grid-template-columns:1fr auto;gap:6px 10px}
+  .grant-about{grid-column:1/-1;grid-row:2}
+  .grant-role{grid-row:1;grid-column:2}
+  .grant-dates,.grant-role{font-size:.94rem}
+}
+@media(max-width:720px){
+  .hero{padding:36px 0 26px}
+  .hero h1{margin:0 0 .9rem;font-size:2.16rem}
+  .funding-intro,.industry p{font-size:1.045rem}
+  .grants li{padding:1.15rem 0}
+  .grant-section{margin-top:1.9rem}
+  .hero-summary{max-width:100%}
+  .profile-links{margin-top:15px}
+  .hero-copy{padding-bottom:23px}
+  .hero-image img{aspect-ratio:1.65}
+  .news li{display:block;position:relative;padding-left:21px}
+  .news li+li,.annual .news li+li{padding-top:16px}
+  .news li>div{position:static;padding-left:0}
+  .news time{font-size:.91rem;position:relative;display:block;margin:0 0 2px}
+  .news time:before{content:"";position:absolute;width:7px;height:7px;top:8px;left:-20px;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px var(--paper);z-index:1}
+  .news li>div:before,.news li>div:after{display:none}
+  .news li:not(:last-child):after{content:"";position:absolute;left:4px;top:14px;bottom:-22px;background:#becfc6;width:1px}
+  .news li+li:not(:last-child):after{top:30px}
+  .section-heading h2{font-size:1.84rem}
+  .section-heading .text-action{font-size:.95rem}
+  .annual{padding:23px 0 30px}
+  .page-title{margin:31px 0 24px}
+  .paper{display:block;padding:23px 0}
+  .thumb{margin:0 auto 17px}
+  .paper h3{font-size:1.18rem}
+  .authors,.venue{font-size:.97rem}
+  .year-picker{gap:7px}
+  .research-picker + .year-picker{margin-top:0}
+  .research-picker button{flex:auto;text-wrap:balance}
+  .year-picker button{font-size:.93rem;padding:4px 13px;min-height:35px}
+  .filters input,.filters select{font-size:1rem}
+  .filters select{padding-left:10px;padding-right:29px}
+  .select-wrap svg{right:9px}
+  .filters label{font-size:.92rem}
+  .found{font-size:.93rem;margin:16px 0}
+  .paper-group{margin-top:17px}
+  .legend{font-size:.86rem;column-gap:13px}
+  .year-top{flex-wrap:wrap;gap:9px}
+  .year-top h2{font-size:1.7rem}
+  .year-top .legend{margin-left:auto}
+  .selected .section-heading{align-items:center}
+  .project-grid{grid-template-columns:1fr}
+  .project img{aspect-ratio:1.76}
+  .mini-projects.others{grid-template-columns:1fr}
+  .others a{display:flex;gap:16px;align-items:center}
+  .others img{max-width:115px;margin-bottom:0}
+  .mini-projects a{font-size:1rem}
+  .project-top p{font-size:1rem}
+  .back{margin-top:24px}
+  .project-top h1{font-size:2.2rem}
+}
+@media(max-width:460px){
+  .main-nav a{font-size:clamp(.81rem,3.57vw,.955rem);padding-inline:0}
+  .profile-links{font-size:.97rem;column-gap:15px}
+  .profile-links svg{width:18px;height:18px}
+  .profile-links a,#email-toggle{gap:5px}
+  .grants li{display:flex;flex-wrap:wrap;justify-content:space-between}
+  .grant-about{order:1;flex-basis:100%}
+  .project-links{column-gap:15px}
+  .selected .section-heading{flex-wrap:wrap;gap:8px}
+  .paper-actions{column-gap:18px}
+  .year-top .legend{flex-basis:100%}
+}
+@media(max-width:415px){
+  html[lang=en] .main-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 5px}
+  html[lang=en] .main-nav a{justify-content:center;font-size:.93rem;min-height:35px}
+  html[lang=en]{scroll-padding-top:136px}
+  .paper-actions{column-gap:14px}
+}
+@media(max-width:355px){
+  .main-nav{gap:4px}
+  .profile-links{column-gap:12px}
+  .section-heading{flex-wrap:wrap}
+  .filters{display:flex;flex-direction:column}
+}
