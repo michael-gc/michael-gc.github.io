@@ -1,8 +1,19 @@
 /* Projects and contact */
 .project-grid,.project-top{display:grid;align-items:start;gap:clamp(36px,5vw,74px)}
 .project-grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:42px}
-.project-experience{margin-top:clamp(2rem,4vw,3.5rem);padding-top:clamp(1.6rem,3vw,2.6rem)}
-.project-experience p{margin-top:.85rem;color:var(--muted);font-size:1.06rem}
+.project-experience{margin-top:clamp(2.5rem,5vw,4.5rem);border-top:2px solid var(--green);padding-top:clamp(1.8rem,3.4vw,3rem)}
+.project-experience>h2{font-size:clamp(1.95rem,2.85vw,2.65rem)}
+.project-experience>p{margin-top:1.5rem;color:var(--muted);font-size:1rem}
+.project-experience .project{border-top:0}
+.project-experience h3{font:520 clamp(1.7rem,2.6vw,2.25rem)/1.15 var(--serif);letter-spacing:-.038em;text-wrap:balance}
+.project-experience .project p{margin-bottom:0}
+.experience-cover{position:relative;margin-bottom:20px}
+.project .experience-cover img{margin-bottom:0}
+.experience-status{position:absolute;top:6%;left:3.4%;padding:.48em .95em;font-size:.875rem;line-height:1.35;letter-spacing:.035em;background:#12171ac4;color:white}
+.experience-link img{object-position:50% 30%}
+.experience-link h3{display:flex;align-items:flex-start;justify-content:space-between;gap:.45em}
+.experience-link .icon{width:.8em;height:.8em;margin-top:.12em;stroke-width:1.4;color:var(--green);transition:transform .25s}
+.experience-link:is(:hover,:focus-visible) .icon{color:inherit;transform:translate(2px,-2px)}
 .project{display:flex;flex-direction:column;height:100%;padding-top:24px;border-top:1px solid var(--line)}
 .project img{width:100%;margin:0 auto 20px;aspect-ratio:2.05;object-fit:cover}
 .illustration{height:auto;border-radius:.35rem;transition:transform .3s}

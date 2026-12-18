@@ -6,7 +6,7 @@ window.profile = {
   role: ['Associate Professor', '副研究员'],
   featured: ['adaptive-painting', 'dramaturge', 'pure'],
   biography: [
-    'Chao Guo’s research interests include artificial intelligence, large foundation models, agentic reasoning for long-horizon tasks, intelligent decision-making, and the application of these methods to general tasks, robotic painting, and narrative generation.',
+    'Chao Guo’s research interests include artificial intelligence, large foundation models, agentic reasoning for long-horizon tasks, intelligent decision-making, AI for creation, and the application of these methods to general tasks, robotic painting, and narrative generation.',
     '研究方向包括人工智能、大模型智能体、长程任务推理、智能决策，以及在通用任务、机器人绘画、叙事生成中的应用。'
   ]
 };
@@ -151,6 +151,20 @@ window.projects = {
     overview: ['We explore how a short game can make abstract ideas like sequencing and debugging tangible. Learners make a plan, observe the outcome on a grid, and adjust the instructions. The goal is to make the consequences of each decision visible.', '我们尝试用短小游戏呈现编程中的顺序执行与调试。学习者制订计划，在方格中观察结果，再调整指令。游戏让每一步决定带来的后果都清晰可见。'],
   }
 };
+
+window.experiences = [
+  {
+    title: ['Flying Through Masterpieces', '人在画中游'],
+    description: ['An immersive journey through the worlds of masterpieces', '探索画家眼中的世界'],
+    image: 'assets/flying-through-masterpieces.webp',
+    url: 'https://parallel-art.github.io/Flying-Through-Masterpieces/'
+  },
+  {
+    title: ['Interactive Robotic Painting', '可交互的机器人绘画'],
+    description: ['Create your own personalized painting with our system.', '使用我们的系统创作你自己的绘画'],
+    image: 'assets/interactive-painting.webp'
+  }
+];
 
 window.researchAreas = {
   gui: ['Agentic Reasoning for Long-Horizon Tasks', '智能体长程任务推理'],

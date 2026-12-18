@@ -13,6 +13,7 @@ const t = (en,cn) => zh ? cn : en;
 const loc = pair => pair[+zh];
 const names = {
   back:'<path d="m15 5-7 7 7 7"/>',
+  outward:'<path d="M4 20 20 4M5 4h15v15"/>',
   down:'<path d="m6 9 6 6 6-6"/>',
   students:'<path d="M2 21v-2a6 6 0 0 1 12 0v2M16 13a5.5 5.5 0 0 1 6 5.5V21"/><circle cx="8" cy="7" r="4"/><path d="M16 3.3a4 4 0 0 1 0 7.4"/>',
   // GitHub Octicons, mark-github-16. See assets/octicons-license.txt.

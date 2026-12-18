@@ -6,6 +6,19 @@ function demoLink(id,cl='action'){
   const label=icon('play')+t('Try demo','体验 Demo');
   return `<button type="button" class="${cl} demo-disabled" disabled>${label}</button>`;
 }
+function experienceCard(item) {
+  const localized = Array.isArray(item.title);
+  const title = clean(localized ? loc(item.title) : item.title);
+  const coverAndTitle = `<div class="experience-cover">
+    <img class="illustration" src="${clean(item.image)}" width="1672" height="941" alt="" loading="lazy">
+    ${item.url ? '' : `<span class="experience-status">${t('Opening Soon','即将开放')}</span>`}
+  </div>
+  <h3${localized ? '' : ' lang="en"'}><span>${title}</span>${item.url ? icon('outward') : ''}</h3>`;
+  return `<article class="project">
+    ${item.url ? external(item.url, coverAndTitle, 'experience-link') : coverAndTitle}
+    <p>${clean(loc(item.description))}</p>
+  </article>`;
+}
 function researchPage() {
   return `<h1 class="page-title">${loc(pages.research)}</h1>
     <div class="project-grid">${Object.entries(projects).map(([id,p])=>`<article class="project">
@@ -15,7 +28,8 @@ function researchPage() {
     </article>`).join('')}</div>
     <section class="project-experience home-section" aria-labelledby="experience-title">
       <h2 id="experience-title">${t('Try Our Projects','体验我们的项目')}</h2>
-      <p>${t('Coming soon','即将上线')}</p>
+      <div class="project-grid">${experiences.map(experienceCard).join('')}</div>
+      <p>${t('More projects coming soon','其他项目即将上线')}</p>
     </section>`;
 }
 function projectPage(id) {
